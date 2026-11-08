@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#dd3126">
+    <title>TAKEPDC 2027 Case Study | Colly Creatives</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <a href="index.html"><img src="images/logo.png" alt="Colly Creatives Logo" class="logo-image"></a>
+        </div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#testimonials">Reviews</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn">
+                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+                </svg>
+                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </button>
+            <div class="toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="case-study">
+        <a href="index.html#projects" class="case-back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Projects</a>
+        <p class="section-label">CASE STUDY</p>
+        <h1>TAKEPDC 2027 Website and Registration System</h1>
+        <p class="case-client">Client: The Living Smile International (Tanzania and Kenya Peace Debate Championship 2027)</p>
+
+        <div class="case-box">
+            <h2>The Brief</h2>
+            <p>The client needed a professional website to promote an international school debate championship and a way for schools in Kenya and Tanzania to register online. Registration was being collected on paper forms and by email.</p>
+        </div>
+
+        <div class="case-box">
+            <h2>What I Built</h2>
+            <ul>
+                <li><strong>A responsive main website</strong> with Home, About Us, Registration, Contact, Privacy Policy and Terms pages, a light and dark mode, a mobile menu and a floating WhatsApp booking card.</li>
+                <li><strong>A step-by-step online registration form</strong> where schools choose their level (Primary, Junior School, Senior/High School or Tertiary), enter their contacts, pick their activities and languages and add their teams and students.</li>
+                <li><strong>A private edit page</strong> where each school changes its registration with its own edit code until the organizers approve it.</li>
+                <li><strong>A secure organizer dashboard</strong> to approve, edit, delete and mark payments, filter by level and see schools counted per activity and level. It can lock registration and download an Excel report with Schools, Entries and Counts sheets.</li>
+            </ul>
+        </div>
+
+        <div class="case-box">
+            <h2>Technical Highlights</h2>
+            <ul>
+                <li><strong>Frontend:</strong> HTML, CSS and JavaScript, designed first in Figma.</li>
+                <li><strong>Backend:</strong> Node.js and Express.</li>
+                <li><strong>Database:</strong> PostgreSQL, with rules that refuse wrong data.</li>
+                <li><strong>Security:</strong> password hashing with bcrypt, login sessions, limits on wrong attempts, private edit codes and a Privacy Policy consent check on both the form and the server.</li>
+                <li><strong>Reports:</strong> Excel export built with ExcelJS.</li>
+            </ul>
+        </div>
+
+        <div class="case-box">
+            <h2>Skills Shown</h2>
+            <p>Full-stack development, database design, responsive design, security basics and working with a real client through changes to the brief.</p>
+            <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Figma</span>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-bottom">&copy; 2026 Colly Creatives. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

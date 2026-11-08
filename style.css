@@ -1069,3 +1069,95 @@ nav a:hover {
 .review-form-box:active {
     border-color: var(--primary-color);
 }
+/* ---------- Case study page ---------- */
+
+.case-study {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 120px 20px 60px;
+}
+
+.case-back {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.case-back:hover {
+    text-decoration: underline;
+}
+
+.case-study .section-label {
+    margin: 0 0 8px;
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.case-study h1 {
+    margin: 0 0 12px;
+    font-size: 38px;
+    line-height: 1.2;
+    background: linear-gradient(90deg, var(--primary-color), var(--text-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.case-client {
+    margin: 0 0 32px;
+    color: var(--text-color);
+    opacity: 0.8;
+}
+
+.case-box {
+    margin-bottom: 24px;
+    padding: 28px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-top: 3px solid var(--primary-color);
+    border-radius: 16px;
+}
+
+.case-box h2 {
+    margin: 0 0 12px;
+    font-size: 22px;
+    color: var(--text-color);
+}
+
+.case-box p,
+.case-box li {
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+.case-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.case-box li {
+    margin-bottom: 12px;
+}
+
+.case-box .project-tags {
+    margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+    .case-study {
+        padding: 100px 16px 40px;
+    }
+
+    .case-study h1 {
+        font-size: 28px;
+    }
+
+    .case-box {
+        padding: 20px;
+    }
+}
